@@ -1,0 +1,99 @@
+# =========================
+# Python cache
+# =========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+
+# =========================
+# IDE settings
+# =========================
+
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# =========================
+# Dataset
+# =========================
+
+# Traffic datasets (PEMS, T-DRIVE, NYCTAXI, etc.)
+dataset/
+
+# Keep empty dataset folder if needed
+# !dataset/.gitkeep
+
+
+# =========================
+# Training outputs
+# =========================
+
+# Logs
+logs/
+*.log
+
+# Model checkpoints
+bestmodels/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+
+# =========================
+# Experiment results
+# =========================
+
+# Generated summaries
+*.json
+
+# TensorBoard
+runs/
+
+# Temporary outputs
+tmp/
+temp/
+
+
+# =========================
+# OS files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+
+# =========================
+# Backup files
+# =========================
+
+*.bak
+*.swp
+*.swo
+
+
+# =========================
+# Local configuration
+# =========================
+
+# Local environment variables
+.env
+
+# Local machine configs
+*.local
