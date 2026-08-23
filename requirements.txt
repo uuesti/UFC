@@ -1,0 +1,4 @@
+# Minimal direct runtime dependencies.
+numpy==2.4.3
+PyYAML==6.0.3
+torch==2.11.0

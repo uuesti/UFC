@@ -1,0 +1,230 @@
+---
+PEMS03:
+  dataset: PEMS03
+  flow_index: 0
+  speed_index: 2
+  free_flow_quantile: 0.95
+  spatial_modes: [no_sab, i_trans, ud_trans, u_trans, s_trans]
+  u_fast: true
+  flow_embedding_dim: 24
+  congestion_embedding_dim: 24
+  tod_embedding_dim: 24
+  dow_embedding_dim: 0
+  adaptive_embedding_dim: 80
+  feed_forward_dim: 256
+  num_heads: 4
+  temporal_layers: 3
+  spatial_layers: 1
+  dropout: 0.1
+  mixed_proj: true
+  batch_size: 16
+  max_epochs: 300
+  patience: 10
+  optimizer: adam
+  learning_rate: 0.001
+  weight_decay: 0.0005
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  adam_eps: 1.0e-08
+  loss: masked_huber
+  huber_delta: 1.0
+  clip_grad: 0.0
+  grad_accum_steps: 1
+  scheduler: multistep
+  lr_milestones: [15, 30, 40]
+  lr_gamma: 0.1
+  num_workers: 8
+  device: auto
+  deterministic: true
+
+PEMS04:
+  dataset: PEMS04
+  flow_index: 0
+  speed_index: 2
+  free_flow_quantile: 0.95
+  spatial_modes: [no_sab, i_trans, ud_trans, u_trans, s_trans]
+  u_fast: true
+  flow_embedding_dim: 24
+  congestion_embedding_dim: 24
+  tod_embedding_dim: 24
+  dow_embedding_dim: 24
+  adaptive_embedding_dim: 80
+  feed_forward_dim: 256
+  num_heads: 4
+  temporal_layers: 3
+  spatial_layers: 1
+  dropout: 0.1
+  mixed_proj: true
+  batch_size: 16
+  max_epochs: 300
+  patience: 10
+  optimizer: adam
+  learning_rate: 0.001
+  weight_decay: 0.0005
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  adam_eps: 1.0e-08
+  loss: huber
+  huber_delta: 1.0
+  clip_grad: 0.0
+  grad_accum_steps: 1
+  scheduler: multistep
+  lr_milestones: [25, 40, 60]
+  lr_gamma: 0.1
+  num_workers: 8
+  device: auto
+  deterministic: true
+
+PEMS07:
+  dataset: PEMS07
+  flow_index: 0
+  speed_index: 2
+  free_flow_quantile: 0.95
+  spatial_modes: [no_sab, i_trans, ud_trans, u_trans, s_trans]
+  u_fast: true
+  flow_embedding_dim: 24
+  congestion_embedding_dim: 24
+  tod_embedding_dim: 24
+  dow_embedding_dim: 24
+  adaptive_embedding_dim: 80
+  feed_forward_dim: 256
+  num_heads: 4
+  temporal_layers: 3
+  spatial_layers: 3
+  dropout: 0.1
+  mixed_proj: true
+  batch_size: 16
+  max_epochs: 300
+  patience: 10
+  optimizer: adam
+  learning_rate: 0.001
+  weight_decay: 0.001
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  adam_eps: 1.0e-08
+  loss: huber
+  huber_delta: 1.0
+  clip_grad: 0.0
+  grad_accum_steps: 1
+  scheduler: multistep
+  lr_milestones: [25, 40, 60]
+  lr_gamma: 0.1
+  num_workers: 8
+  device: auto
+  deterministic: true
+
+PEMS08:
+  dataset: PEMS08
+  flow_index: 0
+  speed_index: 2
+  free_flow_quantile: 0.95
+  spatial_modes: [no_sab, i_trans, ud_trans, u_trans, s_trans]
+  u_fast: true
+  flow_embedding_dim: 24
+  congestion_embedding_dim: 24
+  tod_embedding_dim: 24
+  dow_embedding_dim: 24
+  adaptive_embedding_dim: 80
+  feed_forward_dim: 256
+  num_heads: 4
+  temporal_layers: 3
+  spatial_layers: 1
+  dropout: 0.1
+  mixed_proj: true
+  batch_size: 16
+  max_epochs: 200
+  patience: 10
+  optimizer: adam
+  learning_rate: 0.001
+  weight_decay: 0.0015
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  adam_eps: 1.0e-08
+  loss: huber
+  huber_delta: 1.0
+  clip_grad: 0.0
+  grad_accum_steps: 1
+  scheduler: multistep
+  lr_milestones: [30, 45, 65]
+  lr_gamma: 0.1
+  num_workers: 8
+  device: auto
+  deterministic: true
+
+T-DRIVE:
+  dataset: T-DRIVE
+  part_train_ratio: 1.0
+  grid_scaler: standard
+  spatial_modes: [no_sab, i_trans, u_trans, s_trans]
+  u_fast: true
+  flow_embedding_dim: 24
+  tod_embedding_dim: 24
+  dow_embedding_dim: 24
+  adaptive_embedding_dim: 80
+  feed_forward_dim: 256
+  num_heads: 4
+  temporal_layers: 3
+  spatial_layers: 3
+  dropout: 0.1
+  mixed_proj: true
+  batch_size: 16
+  max_epochs: 200
+  patience: 50
+  optimizer: adamw
+  learning_rate: 0.001
+  weight_decay: 0.05
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  adam_eps: 1.0e-08
+  loss: huber
+  huber_delta: 2.0
+  grid_mask_threshold: 10.0
+  clip_grad: 5.0
+  grad_accum_steps: 1
+  scheduler: warmup_cosine
+  lr_eta_min: 1.0e-04
+  lr_decay_ratio: 0.1
+  lr_warmup_epochs: 5
+  lr_warmup_init: 1.0e-06
+  num_workers: 8
+  device: auto
+  deterministic: true
+
+NYCTAXI:
+  dataset: NYCTAXI
+  part_train_ratio: 1.0
+  grid_scaler: standard
+  spatial_modes: [no_sab, i_trans, u_trans, s_trans]
+  u_fast: true
+  flow_embedding_dim: 24
+  tod_embedding_dim: 24
+  dow_embedding_dim: 24
+  adaptive_embedding_dim: 80
+  feed_forward_dim: 256
+  num_heads: 4
+  temporal_layers: 3
+  spatial_layers: 1
+  dropout: 0.1
+  mixed_proj: true
+  batch_size: 16
+  max_epochs: 200
+  patience: 50
+  optimizer: adamw
+  learning_rate: 0.001
+  weight_decay: 0.05
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  adam_eps: 1.0e-08
+  loss: huber
+  huber_delta: 2.0
+  grid_mask_threshold: 10.0
+  clip_grad: 5.0
+  grad_accum_steps: 1
+  scheduler: warmup_cosine
+  lr_eta_min: 1.0e-04
+  lr_decay_ratio: 0.1
+  lr_warmup_epochs: 5
+  lr_warmup_init: 1.0e-06
+  num_workers: 8
+  device: auto
+  deterministic: true
